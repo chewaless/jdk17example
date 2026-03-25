@@ -1,4 +1,4 @@
-package jdk8example;
+package jdk17example;
 
 public class Sample {
 
